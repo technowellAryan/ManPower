@@ -4,7 +4,7 @@ dotenv.config(); // ✅ ensure env is loaded
 import nodemailer from "nodemailer";
 
 // ✅ Transporter (Hostinger stable config)
-const transporter = nodemailer.createTransport({
+export const transporter = nodemailer.createTransport({
   host: "smtp.hostinger.com",
   port: 587,
   secure: false,
